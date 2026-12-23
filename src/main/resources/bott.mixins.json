@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.bottmc.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "Held"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

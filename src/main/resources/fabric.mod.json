@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "bottclient",
+  "version": "${version}",
+  "name": "Bott Client",
+  "description": "Custom PvP & Utility Client for Minecraft Java 26.4 with Theme Selector, FPS Optimizer, Non-Block Item Size Changer, and Auction Icon Search.",
+  "authors": ["BottMC"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.bottmc.client.BottClient"
+    ]
+  },
+  "mixins": [
+    "bott.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": ">=26.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
